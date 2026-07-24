@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+src-tauri/target/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Cursor / AI tooling
+.cursor/
+.cursorrules
+.cursorignore
+.claude/
+
+# Local examples (optional test files)
+example/
+
+# Tauri bundle artifacts
+src-tauri/WixTools/
+
+# Planning notes (local only)
+.planning/
+0-UI-REVIEW.md
